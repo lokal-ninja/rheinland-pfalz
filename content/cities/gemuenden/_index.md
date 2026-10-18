@@ -1,6 +1,6 @@
 ---
 title: Gemünden
 url: /gemuenden/
-latitude: 49.898
-longitude: 7.485
+latitude: 49.895
+longitude: 7.479
 ---
