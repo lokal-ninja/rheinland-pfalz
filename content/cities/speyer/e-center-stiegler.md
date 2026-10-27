@@ -1,5 +1,5 @@
 ---
-title: "E center Stiegler"
+title: "E-Center Stiegler"
 url: /speyer/e-center-stiegler/
 shop: Supermarkt
 ---
