@@ -1,6 +1,6 @@
 ---
 title: Fußgönheim
 url: /fussgoenheim/
-latitude: 49.461
-longitude: 8.293
+latitude: 49.459
+longitude: 8.292
 ---

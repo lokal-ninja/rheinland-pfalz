@@ -1,6 +1,6 @@
 ---
 title: Kirrweiler
 url: /kirrweiler/
-latitude: 49.307
-longitude: 8.146
+latitude: 49.302
+longitude: 8.165
 ---
