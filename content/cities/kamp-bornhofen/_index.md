@@ -1,6 +1,6 @@
 ---
 title: Kamp-Bornhofen
 url: /kamp-bornhofen/
-latitude: 50.232
-longitude: 7.612
+latitude: 50.231
+longitude: 7.613
 ---
