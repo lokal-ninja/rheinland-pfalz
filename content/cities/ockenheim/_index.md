@@ -1,6 +1,6 @@
 ---
 title: Ockenheim
 url: /ockenheim/
-latitude: 49.94
-longitude: 7.97
+latitude: 49.944
+longitude: 7.971
 ---

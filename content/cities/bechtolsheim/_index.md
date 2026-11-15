@@ -1,6 +1,6 @@
 ---
 title: Bechtolsheim
 url: /bechtolsheim/
-latitude: 49.806
-longitude: 8.196
+latitude: 49.807
+longitude: 8.193
 ---
