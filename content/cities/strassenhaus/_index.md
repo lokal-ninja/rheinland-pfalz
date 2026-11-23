@@ -1,6 +1,6 @@
 ---
 title: Straßenhaus
 url: /strassenhaus/
-latitude: 50.54
-longitude: 7.515
+latitude: 50.541
+longitude: 7.516
 ---
