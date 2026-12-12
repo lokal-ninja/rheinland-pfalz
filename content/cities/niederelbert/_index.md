@@ -1,6 +1,6 @@
 ---
 title: Niederelbert
 url: /niederelbert/
-latitude: 50.401
-longitude: 7.811
+latitude: 50.41
+longitude: 7.81
 ---
